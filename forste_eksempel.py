@@ -1,9 +1,5 @@
 # -*- coding: utf-8 -*-
-"""
-Created on Tue Dec 15 09:18:55 2026
 
-@author: henha
-"""
 
 import pygame
 
