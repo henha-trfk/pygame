@@ -30,4 +30,9 @@ Vi går videre til plattform2.py. Nå er det flere plattformer, og de er alle la
 1. Les gjennom programmet og forklar hvordan denne lista med plattformer påvirker koden.
 2. Juster på plattformene slik at det blir 5-10 hopp med passende vanskelighetsgrad.
 
+## Oppgave 5 
+Ta utgangspunkt i plattform3.py.
+1. Kjør programmet. Hva er annerledes med dette? Les gjennom koden.
+2. Legg inn at spillet avsluttes hvis man havner for langt ned (utenfor skjemen).
+3. Åpen oppgave: Gjør til at det er variasjon i hoppene oppover. Du kan bruke random-biblioteket, og du kan prøve å bruke info om rektanglet du er på til å lage neste rektangel.
 
