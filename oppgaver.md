@@ -23,3 +23,11 @@ Vi fortsetter til plattform1.py. I dette spillet kan man hoppe, og det er kollis
 4. Forklar (på ark, med figurer) hvordan dette programmet simulerer akselerasjon i tyngdefeltet.
 5. Legg inn en ny plattform som du kan hoppe videre til.
 ``` plattform2 = pygame.Rect(550, 250, 150, 20)```
+
+## Oppgave 4
+Vi går videre til plattform2.py. Nå er det flere plattformer, og de er alle lagt i en liste. 
+
+1. Les gjennom programmet og forklar hvordan denne lista med plattformer påvirker koden.
+2. Juster på plattformene slik at det blir 5-10 hopp med passende vanskelighetsgrad.
+
+
