@@ -13,3 +13,13 @@ Endre på programmet, du kan for eksempel.
 - Endre startposisjonen.
 - Hindre rektangelet i å forlate vinduet.
 - Legge til muligheten for å avslutte spillet med Escape-tasten.
+
+## Oppgave 3
+Vi fortsetter til plattform1.py. I dette spillet kan man hoppe, og det er kollisjon mellom rektangler.
+
+1. Kjør spillet. Hvordan kan du endre på spillet slik at det er mulig å hoppe oppå?
+2. Endre på tyngdekraft, hoppekraft og flytt rektangelet ned, alle måter å få til å hoppe oppå.
+3. Endre på plattformen, gjør den smalere og flytt den sidelengs. Juster slik at du akkurat greier å hoppe oppå.
+4. Forklar (på ark, med figurer) hvordan dette programmet simulerer akselerasjon i tyngdefeltet.
+5. Legg inn en ny plattform som du kan hoppe videre til.
+``` plattform2 = pygame.Rect(550, 250, 150, 20)```
